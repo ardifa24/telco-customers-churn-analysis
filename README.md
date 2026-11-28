@@ -109,8 +109,4 @@ Analisis end-to-end **7.043 pelanggan Telco** (data cleaning, feature engineerin
 3. Mulai dari sheet `Dashboard`, lalu telusuri `pivot-analysis` untuk melihat bukti di balik setiap insight.
 ---
  
-## Author
- 
-**[Nama Anda]**
-[LinkedIn](https://linkedin.com/in/username) | [Email](mailto:email@example.com)
  
