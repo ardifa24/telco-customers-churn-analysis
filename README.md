@@ -1,8 +1,6 @@
 # Telco Customer Churn Analysis: Retention Priorities
  
 Analisis end-to-end **7.043 pelanggan Telco** (data cleaning, feature engineering, pivot analysis, dan dashboard Excel) untuk menjawab pertanyaan tim Marketing: **faktor apa yang paling berkaitan dengan churn dan paling besar dampak pendapatannya**, sebagai dasar prioritas program retensi.
-
-![Dashboard](Telco-Customers-Churn-Dashboard.png)
  
 ---
  
@@ -35,6 +33,8 @@ Analisis end-to-end **7.043 pelanggan Telco** (data cleaning, feature engineerin
 ---
  
 ## Key Insights
+
+![Dashboard](Telco-Customers-Churn-Dashboard.png)
 
 ![Pivot Table Analysis](Telco-Customers-Churn-Analysis-With-Pivot-Table.png)
  
